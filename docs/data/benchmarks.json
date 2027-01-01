@@ -3,7 +3,7 @@
     "sumber": "Gabungan Yahoo Finance (^JKSE, GC=F, IDR=X), LPS, dan publikasi resmi Bank Indonesia",
     "url": "https://www.lps.go.id/",
     "lisensi": "Data publik resmi & pasar terbuka",
-    "tanggal_pengambilan": "2026-12-25",
+    "tanggal_pengambilan": "2027-01-01",
     "periode": "Suku bunga: Snapshot Des 2026 / TW III 2026; Seri pasar: 5 tahun bulanan terakhir",
     "cakupan_wilayah": "Nasional Indonesia",
     "keterbatasan": "Feed API otomatis untuk SBN 10Y dan Inflasi BPS tidak tersedia stabil tanpa autentikasi; nilai acuan dicantumkan transparan dan dapat diubah pengguna di Kalkulator ROI."
@@ -19,7 +19,7 @@
       "metadata": {
         "sumber": "Lembaga Penjamin Simpanan (LPS)",
         "url": "https://www.lps.go.id/",
-        "tanggal_pengambilan": "2026-12-25",
+        "tanggal_pengambilan": "2027-01-01",
         "periode": "Berlaku 1 Desember 2026 – 31 Januari 2027",
         "cakupan_wilayah": "Nasional (Bank Umum Rupiah)",
         "keterbatasan": "TBP LPS adalah batas atas bunga penjaminan; bunga aktual bank tertentu bisa lebih rendah atau lebih tinggi (tidak dijamin jika di atas TBP)."
@@ -32,7 +32,7 @@
       "metadata": {
         "sumber": "Bank Indonesia — Keputusan RDG Desember 2026",
         "url": "https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx",
-        "tanggal_pengambilan": "2026-12-25",
+        "tanggal_pengambilan": "2027-01-01",
         "periode": "Desember 2026",
         "cakupan_wilayah": "Nasional",
         "keterbatasan": "Suku bunga kebijakan acuan, bukan suku bunga kredit ritel."
@@ -45,7 +45,7 @@
       "metadata": {
         "sumber": "Bank Indonesia — Laporan SHPR TW III 2026, Grafik 9 (Laporan Bank Umum Terintegrasi)",
         "url": "https://www.bi.go.id/id/publikasi/laporan/Documents/SHPR_Tw_III_2026.pdf",
-        "tanggal_pengambilan": "2026-12-27",
+        "tanggal_pengambilan": "2027-01-01",
         "periode": "Triwulan III 2026",
         "cakupan_wilayah": "Nasional (Bank Umum)",
         "keterbatasan": "Rata-rata suku bunga KPR industri; bunga fixed promo awal bank bisa lebih rendah dan bunga floating setelah promo umumnya lebih tinggi."
@@ -61,7 +61,7 @@
       "metadata": {
         "sumber": "Acuan publikasi pasar obligasi pemerintah 2026 (kisaran ~6,7%–6,8%, tanpa feed API otomatis)",
         "url": "https://www.djppr.kemenkeu.go.id/",
-        "tanggal_pengambilan": "2026-12-25",
+        "tanggal_pengambilan": "2027-01-01",
         "periode": "Acuan 2026 (bukan kutipan real-time harian)",
         "cakupan_wilayah": "Nasional (SBN IDR 10 Tahun)",
         "keterbatasan": "Tidak memiliki endpoint API terbuka stabil; pengguna dapat mengubah angka yield SBN langsung di Kalkulator ROI."
@@ -75,7 +75,7 @@
       "metadata": {
         "sumber": "Bank Indonesia — Sasaran Inflasi Nasional 2026 (2,5% ± 1%)",
         "url": "https://www.bi.go.id/id/fungsi-utama/moneter/inflasi/default.aspx",
-        "tanggal_pengambilan": "2026-12-25",
+        "tanggal_pengambilan": "2027-01-01",
         "periode": "Sasaran 2026 (bukan indeks IHK bulanan aktual)",
         "cakupan_wilayah": "Nasional",
         "keterbatasan": "Endpoint API otomatis World Bank/FRED timeout dari jaringan lokal saat pembuatan pipeline. Menggunakan titik tengah sasaran resmi BI 2,5% dan dapat diubah pengguna."
@@ -88,10 +88,10 @@
       "simbol": "^JKSE",
       "status": "tersedia_otomatis",
       "jenis": "historis_5_tahun",
-      "cagr_tahunan_pct": -4.79,
-      "volatilitas_tahunan_pct": 18.18,
+      "cagr_tahunan_pct": -4.93,
+      "volatilitas_tahunan_pct": 18.21,
       "nilai_awal": 6631.15,
-      "nilai_akhir": 5189.21,
+      "nilai_akhir": 5151.49,
       "seri_bulanan": [
         {
           "ym": "2021-12",
@@ -331,18 +331,18 @@
         },
         {
           "ym": "2026-11",
-          "nilai": 5189.21
+          "nilai": 5151.49
         },
         {
           "ym": "2026-12",
-          "nilai": 5189.21
+          "nilai": 5151.49
         }
       ],
       "metadata": {
         "sumber": "Yahoo Finance — Indeks Harga Saham Gabungan (^JKSE)",
         "url": "https://finance.yahoo.com/quote/%5EJKSE/",
         "lisensi": "Data pasar publik (informasi, bukan nasihat investasi)",
-        "tanggal_pengambilan": "2026-12-25",
+        "tanggal_pengambilan": "2027-01-01",
         "periode": "2021-12 – 2026-12 (61 bulan)",
         "cakupan_wilayah": "Nasional (BEI)",
         "keterbatasan": "CAGR harga indeks tidak memasukkan dividen (bukan total return index). Kinerja masa lalu tidak menjamin hasil masa depan."
@@ -353,10 +353,10 @@
       "simbol": "GC=F × IDR=X / 31,1035",
       "status": "tersedia_otomatis",
       "jenis": "historis_5_tahun",
-      "cagr_tahunan_pct": 21.49,
-      "volatilitas_tahunan_pct": 17.81,
+      "cagr_tahunan_pct": 21.16,
+      "volatilitas_tahunan_pct": 18.1,
       "nilai_awal": 829970.6,
-      "nilai_akhir": 2160223.02,
+      "nilai_akhir": 2132099.02,
       "seri_bulanan": [
         {
           "ym": "2022-01",
@@ -544,14 +544,14 @@
         },
         {
           "ym": "2026-12",
-          "nilai": 2160223
+          "nilai": 2132099
         }
       ],
       "metadata": {
         "sumber": "Yahoo Finance — COMEX Gold Futures (GC=F) × Kurs USD/IDR (IDR=X)",
         "url": "https://finance.yahoo.com/quote/GC%3DF/",
         "lisensi": "Data pasar publik (informasi)",
-        "tanggal_pengambilan": "2026-12-25",
+        "tanggal_pengambilan": "2027-01-01",
         "periode": "2022-01 – 2026-12 (47 bulan)",
         "cakupan_wilayah": "Global dikonversi ke Rupiah",
         "keterbatasan": "Proksi harga emas spot global dalam IDR/gram; BELUM memperhitungkan spread beli–jual emas fisik ritel (mis. Antam) maupun biaya cetak/simpan."
